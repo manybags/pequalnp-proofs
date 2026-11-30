@@ -1,4 +1,3 @@
-import Mathlib
 import PEqualNP.Defs
 import PEqualNP.Library.LRAT.LinkN2
 
